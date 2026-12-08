@@ -1,14 +1,16 @@
 // ==UserScript==
 // @name         Muv-Luv Girls Garden X - Smart Maze Bot
-// @namespace    https://github.com/YourName/muvluv-smart-maze
+// @namespace    https://github.com/Oxcygen/muvluv-auto-maze
 // @version      7.0.0
 // @description  Smart Maze Dive automation with anti-risky lookahead pathfinding, relic scorer, auto-rest, Life Core auto-buy, helper auto-swap, and Tune-up auto-buyer.
-// @author       YourName
+// @author       Oxcygen
 // @license      MIT
 // @match        *://*.liminalprotocol.com/*
 // @require      https://cdnjs.cloudflare.com/ajax/libs/msgpack-lite/0.1.26/msgpack.min.js
 // @run-at       document-start
 // @grant        none
+// @updateURL    https://raw.githubusercontent.com/Oxcygen/muvluv-auto-maze/main/muvluv-smart-maze.user.js
+// @downloadURL  https://raw.githubusercontent.com/Oxcygen/muvluv-auto-maze/main/muvluv-smart-maze.user.js
 // ==/UserScript==
 
 /*
