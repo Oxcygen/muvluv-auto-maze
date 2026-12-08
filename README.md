@@ -13,7 +13,7 @@ A lightweight Tampermonkey userscript that automates **Maze Dive** runs with sma
 - **Auto Tune-up & Infinite Loop (`∞`):** Buys Daily limited items first, then upgrades Type Gear → Mining → Artifacts, with an optional `∞` loop that stops automatically once all non-daily upgrades for the selected area are maxed.
 
 ## Setup & Usage
-1. Install [Tampermonkey](https://www.tampermonkey.net/) in your browser and add this script.
+1. Install [Tampermonkey](https://www.tampermonkey.net/) in your browser and [install this script](https://raw.githubusercontent.com/Oxcygen/muvluv-auto-maze/main/muvluv-smart-maze.user.js).
 2. Open the **EROLABS web version** of the game and wait until the top-right panel shows `Token ready!`.
 3. **First-time setup:** Start **1 manual Maze Dive run** so the script automatically captures your Party ID and Area.
 4. Set your target **Area**, **`Heal<`** HP% threshold (recommended: `70–80%`), and number of **Runs** (or check **`∞`**).
